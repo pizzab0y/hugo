@@ -15,8 +15,6 @@ pipeline {
             steps {
                 sh 'which go'
                 sh 'go version'
-                git branch: 'stable',
-                    url: 'https://github.com/pizzab0y/hugo.git'
             }
         }
         stage('Build') {
